@@ -1,0 +1,17 @@
+{
+  "name": "memeow",
+  "version": "1.0.0",
+  "description": "MEMEOW (哈基米大暴走) — Chaotic Hakimi Cat Meme Arcade: Beat-Synced Survivors Roguelite, Suika Cat Merge & Procedural WebAudio Bongo DJ Synth",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5",
+    "vitest": "^2.1.8"
+  }
+}
